@@ -2,13 +2,13 @@ import React from 'react'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import { ToastContainer } from 'react-toastify'
 import Admin from './Admin/Admin'
+import Nav from './Admin/Nav'
 import Create from './Admin/Create'
 import View from './Admin/View'
 import Update from './Admin/Update'
 import Register from './Register/Register'
 import Login from './Login/Login'
 import Protected from './Register/Protected'
-import Nav from './Admin/Nav'
 
 const router = createBrowserRouter([
   {
