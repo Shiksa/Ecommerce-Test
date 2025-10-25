@@ -40,7 +40,7 @@ const router = createBrowserRouter([
             element: <View />
           },
           {
-            path: "update/:id", // ✅ becomes /admin/update/:id
+            path: "update/:id",
             element: <Update />
           }
         ]
