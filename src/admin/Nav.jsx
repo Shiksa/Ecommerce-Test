@@ -25,7 +25,7 @@ const Nav = () => {
                             <Link to="/admin/create">Create</Link>
                         </li>
                         <li>
-                            <Link to="admin/view">View</Link>
+                            <Link to="/admin/view">View</Link>
                         </li>
                         <li>
                             <button onClick={handleLogout}>Logout</button>

@@ -1,7 +1,7 @@
 import React from 'react'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import { ToastContainer } from 'react-toastify'
-import Admin from './admin/Admin'
+import Admin from './Admin/Admin'
 import Nav from './Admin/Nav'
 import Create from './Admin/Create'
 import View from './Admin/View'
@@ -28,25 +28,27 @@ const router = createBrowserRouter([
     element: <Admin />,
     children: [
       {
-        path: "/admin",
+        path: "",          // default child of /admin
         element: <Nav />,
         children: [
           {
-            path: "/admin/create",
+            path: "create",   // ✅ becomes /admin/create
             element: <Create />
           },
           {
-            path: "/admin/view",
+            path: "view",     // ✅ becomes /admin/view
             element: <View />
           },
           {
-            path: "/admin/update/:id",
+            path: "update/:id", // ✅ becomes /admin/update/:id
             element: <Update />
           }
         ]
-      }]
+      }
+    ]
   }
-])
+]);
+
 
 const App = () => {
   return (
